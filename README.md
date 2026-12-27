@@ -2,6 +2,12 @@
 
 A responsive society website built with React, Vite, Express and PostgreSQL. Its visual direction draws on the supplied Solacia logo: garden green, soft sage, warm cream and editorial typography. The supplied entrance photograph is used on the site; the original logo and photo files are preserved.
 
+## Live deployment
+
+[View the Render preview](https://solacia-row-house-website.onrender.com/).
+
+This deployment is currently a visual preview with illustrative content. Resident accounts, notices, enquiries and other PostgreSQL-backed features require database configuration. WhatsApp alerts additionally require Meta Cloud API credentials and an approved message template.
+
 ## Run locally
 
 Requirements: Node.js 20+ and PostgreSQL 14+.
