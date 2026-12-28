@@ -90,7 +90,7 @@ img { display: block; max-width: 100%; }
 .brand-name span { font: 600 9px/1 "DM Sans", sans-serif; letter-spacing: .14em; }
 .header-right { display: flex; align-items: center; gap: 22px; }
 .main-nav { display: flex; align-items: center; gap: clamp(16px, 2.5vw, 38px); }
-.main-nav > a { font-size: 12px; transition: color .2s ease; }
+.main-nav > a { font-size: 13px; transition: color .2s ease; }
 .main-nav > a:hover, .footer-links a:hover { color: #758843; }
 .main-nav .nav-cta { display: inline-flex; align-items: center; gap: 9px; padding: 11px 15px; color: var(--cream); background: var(--green); }
 .theme-toggle { width: 40px; height: 40px; padding: 0; display: inline-grid; flex: 0 0 auto; place-items: center; border: 1px solid var(--line); color: var(--ink); background: transparent; cursor: pointer; transition: border-color .2s, background .2s; }
@@ -421,7 +421,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 900px) {
   :root { --page-gutter: 5vw; }
   .main-nav { gap: 17px; }
-  .main-nav > a { font-size: 12px; }
+  .main-nav > a { font-size: 13px; }
   .intro-content { padding-left: 5%; gap: 5%; }
   .highlights-panel { padding-right: 7%; padding-left: 7%; }
   .highlight-stats small { max-width: 110px; text-align: right; line-height: 1.5; }
@@ -445,7 +445,7 @@ img { display: block; max-width: 100%; }
   .menu-toggle { display: grid; place-items: center; }
   .main-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 10px var(--page-gutter) 19px; background: var(--cream); border-bottom: 1px solid #dfe1d7; box-shadow: 0 14px 18px rgba(24, 44, 33, .08); }
   .main-nav.nav-open { display: flex; flex-direction: column; }
-  .main-nav > a { padding: 13px 0; border-bottom: 1px solid #e4e5dc; font-size: 12px; }
+  .main-nav > a { padding: 13px 0; border-bottom: 1px solid #e4e5dc; font-size: 14px; }
   .main-nav .nav-cta { justify-content: space-between; margin-top: 12px; padding: 13px; }
   .hero { min-height: 650px; min-height: min(700px, calc(100svh - 98px)); align-items: end; }
   .hero-image { background-position: 51% center; }
